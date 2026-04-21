@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ramen — Kaze 風</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;600;700;900&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .sub-hero { min-height: 55vh; display: flex; align-items: flex-end; position: relative; padding-bottom: 80px; }
+    .sub-hero-bg { position: absolute; inset: 0; }
+    .sub-hero-bg img { width: 100%; height: 100%; object-fit: cover; }
+    .sub-hero-overlay { position: absolute; inset: 0; background: linear-gradient(to top, var(--bg) 0%, rgba(10,10,10,0.3) 50%, rgba(10,10,10,0.6) 100%); }
+    .sub-hero-content { position: relative; z-index: 2; max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 60px); }
+    .breadcrumb { font-family: var(--font-ui); font-size: 0.72rem; color: var(--text-dim); margin-bottom: 14px; }
+    .breadcrumb a { color: var(--accent); }
+    .sub-hero-kanji { font-family: var(--font-display); font-size: 3rem; color: var(--accent); opacity: 0.2; position: absolute; right: clamp(20px,5vw,80px); top: 50%; transform: translateY(-50%); writing-mode: vertical-rl; }
+
+    .ramen-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 28px; }
+    .ramen-card {
+      background: var(--bg-card);
+      border-left: 3px solid var(--accent);
+      padding: 32px;
+      box-shadow: 0 0 0 1px rgba(196,30,42,0.05), 0 4px 16px rgba(0,0,0,0.3);
+      transition: transform 0.5s var(--ease-out-expo), box-shadow 0.5s;
+    }
+    .ramen-card:hover { transform: translateY(-4px); box-shadow: 0 0 0 1px rgba(196,30,42,0.1), 0 12px 40px rgba(0,0,0,0.4); }
+    .ramen-card-kanji { font-family: var(--font-display); font-size: 1.5rem; color: var(--accent); opacity: 0.3; margin-bottom: 12px; display: block; }
+    .ramen-card-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px; }
+    .ramen-card-name { font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; }
+    .ramen-card-price { font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--accent); }
+    .ramen-card-desc { font-size: 0.9rem; color: var(--text-muted); line-height: 1.7; margin-bottom: 12px; }
+    .ramen-card-tag { font-family: var(--font-ui); font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 10px; border: 1px solid rgba(196,30,42,0.15); color: var(--text-dim); display: inline-block; }
+    .ramen-spice { display: flex; gap: 3px; margin-top: 8px; }
+    .ramen-spice span { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); opacity: 0.3; }
+    .ramen-spice span.active { opacity: 1; }
+  </style>
+</head>
+<body>
+
+  <header class="header scrolled" id="header">
+    <div class="header-inner">
+      <a href="../index.html" class="logo"><span class="logo-kanji">風</span><span class="logo-text">Kaze</span></a>
+      <nav class="nav" id="nav">
+        <a href="../index.html" class="nav-link">Inicio</a>
+        <a href="../sushi-bar/index.html" class="nav-link">Sushi Bar</a>
+        <a href="../sake-menu/index.html" class="nav-link">Sake</a>
+        <a href="../omakase/index.html" class="nav-cta">Omakase</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="sub-hero">
+    <div class="sub-hero-bg"><img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=1920&h=800&q=80" alt="Ramen"></div>
+    <div class="sub-hero-overlay"></div>
+    <span class="sub-hero-kanji">拉麺</span>
+    <div class="sub-hero-content">
+      <div class="breadcrumb"><a href="../index.html">Inicio</a> / Ramen</div>
+      <h1 class="section-title reveal-up">Ramen</h1>
+      <p class="section-desc reveal-up" style="--d:0.1s">Caldos com ate 48 horas de coccao, macarrao fresco feito in-house. Comfort food japones no mais alto nivel.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label reveal-up">Nossos Ramens</span>
+        <h2 class="section-title reveal-up" style="--d:0.1s">Caldos da alma</h2>
+      </div>
+      <div class="ramen-grid">
+        <div class="ramen-card reveal-up" style="--d:0s">
+          <span class="ramen-card-kanji">豚骨</span>
+          <div class="ramen-card-top"><h3 class="ramen-card-name">Tonkotsu 48h</h3><span class="ramen-card-price">R$ 68</span></div>
+          <p class="ramen-card-desc">Caldo de ossos de porco cozido por 48 horas. Chashu de barriga, ovo marinado 24h, nori, negi, oleo de alho negro.</p>
+          <span class="ramen-card-tag">Mais pedido</span>
+          <div class="ramen-spice"><span class="active"></span><span class="active"></span><span></span><span></span><span></span></div>
+        </div>
+        <div class="ramen-card reveal-up" style="--d:0.1s">
+          <span class="ramen-card-kanji">味噌</span>
+          <div class="ramen-card-top"><h3 class="ramen-card-name">Miso Ramen</h3><span class="ramen-card-price">R$ 58</span></div>
+          <p class="ramen-card-desc">Pasta de miso de Hokkaido, caldo dashi, manteiga, milho grelhado, moyashi, chashu de porco.</p>
+          <span class="ramen-card-tag">Classico</span>
+          <div class="ramen-spice"><span class="active"></span><span></span><span></span><span></span><span></span></div>
+        </div>
+        <div class="ramen-card reveal-up" style="--d:0.2s">
+          <span class="ramen-card-kanji">辛</span>
+          <div class="ramen-card-top"><h3 class="ramen-card-name">Tantanmen</h3><span class="ramen-card-price">R$ 62</span></div>
+          <p class="ramen-card-desc">Caldo de gergelim com carne moida picante, bok choy, oleo de pimenta sichuan, amendoim torrado.</p>
+          <span class="ramen-card-tag">Picante</span>
+          <div class="ramen-spice"><span class="active"></span><span class="active"></span><span class="active"></span><span class="active"></span><span></span></div>
+        </div>
+        <div class="ramen-card reveal-up" style="--d:0.05s">
+          <span class="ramen-card-kanji">醤油</span>
+          <div class="ramen-card-top"><h3 class="ramen-card-name">Shoyu Ramen</h3><span class="ramen-card-price">R$ 55</span></div>
+          <p class="ramen-card-desc">Caldo claro de frango e shoyu artesanal, bamboo menma, nori, negi, ovo marinado.</p>
+          <span class="ramen-card-tag">Leve</span>
+          <div class="ramen-spice"><span class="active"></span><span></span><span></span><span></span><span></span></div>
+        </div>
+        <div class="ramen-card reveal-up" style="--d:0.15s">
+          <span class="ramen-card-kanji">黒</span>
+          <div class="ramen-card-top"><h3 class="ramen-card-name">Kuro Ramen</h3><span class="ramen-card-price">R$ 72</span></div>
+          <p class="ramen-card-desc">Tonkotsu com oleo de alho negro queimado. Chashu flambe, ovo marinado em trufa, funghi.</p>
+          <span class="ramen-card-tag">Especial do chef</span>
+          <div class="ramen-spice"><span class="active"></span><span class="active"></span><span class="active"></span><span></span><span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container"><div class="footer-bottom"><p>2024 Kaze. Todos os direitos reservados.</p></div></div>
+  </footer>
+
+  <a href="https://wa.me/5511345678901" class="whatsapp-float" aria-label="WhatsApp" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+  <script src="../js/main.js"></script>
+</body>
+</html>

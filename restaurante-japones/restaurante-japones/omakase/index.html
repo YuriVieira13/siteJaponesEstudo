@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Omakase — Kaze 風</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;600;700;900&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .sub-hero { min-height: 65vh; display: flex; align-items: flex-end; position: relative; padding-bottom: 80px; }
+    .sub-hero-bg { position: absolute; inset: 0; }
+    .sub-hero-bg img { width: 100%; height: 100%; object-fit: cover; }
+    .sub-hero-overlay { position: absolute; inset: 0; background: linear-gradient(to top, var(--bg) 0%, rgba(10,10,10,0.3) 50%, rgba(10,10,10,0.6) 100%); }
+    .sub-hero-content { position: relative; z-index: 2; max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 60px); text-align: center; }
+    .sub-hero-kanji-big { font-family: var(--font-display); font-size: clamp(4rem, 10vw, 8rem); color: var(--accent); opacity: 0.08; position: absolute; top: 40%; left: 50%; transform: translate(-50%, -50%); }
+
+    .omakase-flow { max-width: 700px; margin: 0 auto; }
+    .flow-step {
+      display: grid;
+      grid-template-columns: 60px 1fr;
+      gap: 24px;
+      padding: 32px 0;
+      border-bottom: 1px solid rgba(196,30,42,0.06);
+    }
+    .flow-step-num {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--accent);
+      opacity: 0.3;
+      text-align: center;
+    }
+    .flow-step h4 {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .flow-step p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.7; }
+
+    .reserva-form {
+      max-width: 600px;
+      margin: 0 auto;
+      background: var(--bg-card);
+      padding: 40px;
+      box-shadow: 0 0 0 1px rgba(196,30,42,0.06), 0 8px 32px rgba(0,0,0,0.3);
+    }
+    .form-group { margin-bottom: 18px; }
+    .form-group label {
+      display: block;
+      font-family: var(--font-ui);
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 14px;
+      background: var(--bg-elevated);
+      border: 1px solid rgba(196,30,42,0.1);
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.3s;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus { border-color: var(--accent); }
+    .form-group textarea { min-height: 80px; resize: vertical; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    @media (max-width: 480px) { .form-row { grid-template-columns: 1fr; } }
+
+    .price-tag {
+      text-align: center;
+      margin: 32px 0;
+      padding: 24px;
+      background: var(--bg-elevated);
+      border-left: 3px solid var(--accent);
+    }
+    .price-tag-amount {
+      font-family: var(--font-display);
+      font-size: 2.5rem;
+      font-weight: 900;
+      color: var(--gold);
+    }
+    .price-tag-detail {
+      font-family: var(--font-ui);
+      font-size: 0.72rem;
+      color: var(--text-dim);
+      letter-spacing: 0.08em;
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header scrolled" id="header">
+    <div class="header-inner">
+      <a href="../index.html" class="logo"><span class="logo-kanji">風</span><span class="logo-text">Kaze</span></a>
+      <nav class="nav" id="nav">
+        <a href="../index.html" class="nav-link">Inicio</a>
+        <a href="../sushi-bar/index.html" class="nav-link">Sushi Bar</a>
+        <a href="../ramen/index.html" class="nav-link">Ramen</a>
+        <a href="../sake-menu/index.html" class="nav-link">Sake</a>
+        <a href="../index.html#contato" class="nav-link">Contato</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="sub-hero">
+    <div class="sub-hero-bg"><img src="https://images.unsplash.com/photo-1580822184713-fc5400e7fe10?auto=format&fit=crop&w=1920&h=800&q=80" alt="Omakase"></div>
+    <div class="sub-hero-overlay"></div>
+    <span class="sub-hero-kanji-big">お任せ</span>
+    <div class="sub-hero-content">
+      <span class="section-label reveal-up">Experiencia exclusiva</span>
+      <h1 class="section-title reveal-up" style="--d:0.1s;font-size:clamp(2.5rem,5vw,4rem);">Omakase</h1>
+      <p class="section-desc reveal-up" style="--d:0.2s;margin:0 auto;">"Deixo nas suas maos" — Uma jornada de 15 tempos criada no momento pelo nosso itamae. Apenas 8 lugares no balcao exclusivo.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label reveal-up">A Jornada</span>
+        <h2 class="section-title reveal-up" style="--d:0.1s">15 tempos de pura arte</h2>
+      </div>
+
+      <div class="omakase-flow">
+        <div class="flow-step reveal-up" style="--d:0s">
+          <span class="flow-step-num">01</span>
+          <div><h4>Sakizuke</h4><p>Aperitivo de boas-vindas. Peca sazonal que define o tom da noite.</p></div>
+        </div>
+        <div class="flow-step reveal-up" style="--d:0.05s">
+          <span class="flow-step-num">02</span>
+          <div><h4>Otsukuri</h4><p>Sashimi de 3 peixes do dia, cortados na hora diante dos seus olhos.</p></div>
+        </div>
+        <div class="flow-step reveal-up" style="--d:0.1s">
+          <span class="flow-step-num">03</span>
+          <div><h4>Yakimono</h4><p>Peca grelhada na robata. Pode ser peixe, fruto do mar ou wagyu.</p></div>
+        </div>
+        <div class="flow-step reveal-up" style="--d:0.15s">
+          <span class="flow-step-num">04</span>
+          <div><h4>Niguiri Sequence</h4><p>8 pecas de niguiri servidas uma a uma. O coracao do omakase.</p></div>
+        </div>
+        <div class="flow-step reveal-up" style="--d:0.2s">
+          <span class="flow-step-num">05</span>
+          <div><h4>Temaki & Dessert</h4><p>Temaki de encerramento e sobremesa japonesa artesanal.</p></div>
+        </div>
+      </div>
+
+      <div class="price-tag reveal-up" style="--d:0.1s">
+        <div class="price-tag-amount">R$ 480</div>
+        <div class="price-tag-detail">por pessoa | inclui harmonizacao com sake premium</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label reveal-up">Reservar</span>
+        <h2 class="section-title reveal-up" style="--d:0.1s">Garanta seu lugar</h2>
+        <p class="section-desc reveal-up" style="--d:0.2s">Apenas 8 lugares disponiveis por noite. Servido de quarta a sabado as 20h.</p>
+      </div>
+
+      <div class="reserva-form reveal-up" style="--d:0.1s">
+        <form onsubmit="return false;">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nome</label>
+              <input type="text" placeholder="Seu nome" required>
+            </div>
+            <div class="form-group">
+              <label>Telefone</label>
+              <input type="tel" placeholder="(11) 99999-9999" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="seu@email.com" required>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Data desejada</label>
+              <input type="date" required>
+            </div>
+            <div class="form-group">
+              <label>Numero de pessoas</label>
+              <select required>
+                <option value="">Selecione</option>
+                <option>1 pessoa</option>
+                <option>2 pessoas</option>
+                <option>3 pessoas</option>
+                <option>4 pessoas</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Observacoes</label>
+            <textarea placeholder="Alergias, restricoes alimentares, celebracoes..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-red" style="width:100%;">Solicitar Reserva</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container"><div class="footer-bottom"><p>2024 Kaze. Todos os direitos reservados.</p></div></div>
+  </footer>
+
+  <a href="https://wa.me/5511345678901" class="whatsapp-float" aria-label="WhatsApp" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+  <script src="../js/main.js"></script>
+</body>
+</html>

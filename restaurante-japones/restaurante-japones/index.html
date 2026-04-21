@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kaze 風 — Izakaya Contemporanea</title>
+  <meta name="description" content="Kaze — Izakaya japonesa contemporanea. Sushi, ramen, sake e omakase em um ambiente unico.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;600;700;900&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-kanji">風</span>
+      <span class="loader-name">Kaze</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-kanji">風</span>
+        <span class="logo-text">Kaze</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#filosofia" class="nav-link">Filosofia</a>
+        <a href="#especialidades" class="nav-link">Especialidades</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#sake" class="nav-link">Sake</a>
+        <a href="#galeria" class="nav-link">Galeria</a>
+        <a href="#contato" class="nav-link">Contato</a>
+        <a href="omakase/index.html" class="nav-cta">Omakase</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1580822184713-fc5400e7fe10?auto=format&fit=crop&w=1920&h=1080&q=80" alt="Kaze izakaya">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-grain"></div>
+
+    <!-- Vertical Japanese text decoration -->
+    <div class="hero-vertical hero-vertical-left">
+      <span>居酒屋</span>
+    </div>
+    <div class="hero-vertical hero-vertical-right">
+      <span>風 KAZE</span>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="hero-badge-line"></span>
+        <span>Izakaya Contemporanea</span>
+        <span class="hero-badge-line"></span>
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-title-kanji reveal-up" style="--d:0.15s">風</span>
+        <span class="hero-title-main reveal-up" style="--d:0.3s">Kaze</span>
+        <span class="hero-title-sub reveal-up" style="--d:0.45s">A essencia do vento japones</span>
+      </h1>
+      <p class="hero-desc reveal-up" style="--d:0.6s">Uma jornada sensorial pela culinaria japonesa contemporanea. Sushi artesanal, ramen autoral e a maior colecao de sakes da cidade.</p>
+      <div class="hero-actions reveal-up" style="--d:0.75s">
+        <a href="#menu" class="btn btn-red">Nosso Menu</a>
+        <a href="omakase/index.html" class="btn btn-outline">Omakase</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-dot"></div>
+      <span>Descubra</span>
+    </div>
+  </section>
+
+  <!-- DIVIDER -->
+  <div class="jp-divider">
+    <div class="jp-divider-line"></div>
+    <span class="jp-divider-kanji">道</span>
+    <div class="jp-divider-line"></div>
+  </div>
+
+  <!-- FILOSOFIA -->
+  <section class="section filosofia" id="filosofia">
+    <div class="container">
+      <div class="filosofia-grid">
+        <div class="filosofia-text">
+          <span class="section-label reveal-up">Filosofia</span>
+          <h2 class="section-title reveal-up" style="--d:0.1s">O caminho do sabor</h2>
+          <p class="section-desc reveal-up" style="--d:0.2s">Kaze significa vento. Como o vento, nossa culinaria flui entre a tradicao secular japonesa e a ousadia contemporanea. Cada prato carrega o respeito ao ingrediente e a coragem de reinventar.</p>
+          <p class="section-desc reveal-up" style="--d:0.3s">Nosso itamae treinou por 12 anos em Toquio antes de trazer sua arte para o Brasil, unindo tecnicas milenares com ingredientes locais de excelencia.</p>
+          <div class="filosofia-principles reveal-up" style="--d:0.4s">
+            <div class="principle">
+              <span class="principle-kanji">鮮</span>
+              <div>
+                <strong>Frescor</strong>
+                <p>Ingredientes recebidos diariamente</p>
+              </div>
+            </div>
+            <div class="principle">
+              <span class="principle-kanji">技</span>
+              <div>
+                <strong>Tecnica</strong>
+                <p>12 anos de treinamento em Toquio</p>
+              </div>
+            </div>
+            <div class="principle">
+              <span class="principle-kanji">心</span>
+              <div>
+                <strong>Coracao</strong>
+                <p>Feito com alma e dedicacao</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="filosofia-images">
+          <div class="filosofia-img filosofia-img-main clip-reveal-horizontal">
+            <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=700&h=900&q=80" alt="Itamae preparando sushi">
+          </div>
+          <div class="filosofia-img filosofia-img-float clip-reveal-horizontal" style="--d:0.2s">
+            <img src="https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=400&h=500&q=80" alt="Detalhe culinaria japonesa">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESPECIALIDADES -->
+  <section class="section especialidades" id="especialidades">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label reveal-up">Especialidades</span>
+        <h2 class="section-title reveal-up" style="--d:0.1s">Quatro experiencias unicas</h2>
+      </div>
+      <div class="spec-grid">
+        <a href="sushi-bar/index.html" class="spec-card reveal-up" style="--d:0.1s">
+          <div class="spec-card-scene">
+            <div class="spec-card-face spec-card-front">
+              <div class="spec-card-img">
+                <img src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?auto=format&fit=crop&w=600&h=700&q=80" alt="Sushi Bar">
+              </div>
+              <div class="spec-card-info">
+                <span class="spec-card-kanji">寿司</span>
+                <h3>Sushi Bar</h3>
+                <p>Omakase e pecas avulsas no balcao</p>
+              </div>
+            </div>
+            <div class="spec-card-face spec-card-back">
+              <span class="spec-card-kanji-lg">寿司</span>
+              <h3>Sushi Bar</h3>
+              <p>Sente-se no balcao e veja o itamae criar cada peca com precisao. Peixes importados do mercado de Toyosu, arroz temperado com vinagre artesanal de 3 anos.</p>
+              <span class="spec-card-cta">Explorar</span>
+            </div>
+          </div>
+        </a>
+        <a href="ramen/index.html" class="spec-card reveal-up" style="--d:0.2s">
+          <div class="spec-card-scene">
+            <div class="spec-card-face spec-card-front">
+              <div class="spec-card-img">
+                <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=600&h=700&q=80" alt="Ramen">
+              </div>
+              <div class="spec-card-info">
+                <span class="spec-card-kanji">拉麺</span>
+                <h3>Ramen</h3>
+                <p>Caldos com 48h de coccao</p>
+              </div>
+            </div>
+            <div class="spec-card-face spec-card-back">
+              <span class="spec-card-kanji-lg">拉麺</span>
+              <h3>Ramen</h3>
+              <p>Nosso tonkotsu e cozido por 48 horas para extrair toda a profundidade do sabor. Macarrao fresco feito in-house diariamente. 5 variedades sazonais.</p>
+              <span class="spec-card-cta">Explorar</span>
+            </div>
+          </div>
+        </a>
+        <a href="sake-menu/index.html" class="spec-card reveal-up" style="--d:0.3s">
+          <div class="spec-card-scene">
+            <div class="spec-card-face spec-card-front">
+              <div class="spec-card-img">
+                <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=600&h=700&q=80" alt="Sake">
+              </div>
+              <div class="spec-card-info">
+                <span class="spec-card-kanji">酒</span>
+                <h3>Sake</h3>
+                <p>80+ rotulos de todo o Japao</p>
+              </div>
+            </div>
+            <div class="spec-card-face spec-card-back">
+              <span class="spec-card-kanji-lg">酒</span>
+              <h3>Sake Collection</h3>
+              <p>De junmai-shu a daiginjo, nossa selecao percorre todas as prefeituras do Japao. Degustacoes guiadas pelo nosso sake sommelier toda sexta.</p>
+              <span class="spec-card-cta">Explorar</span>
+            </div>
+          </div>
+        </a>
+        <a href="omakase/index.html" class="spec-card reveal-up" style="--d:0.4s">
+          <div class="spec-card-scene">
+            <div class="spec-card-face spec-card-front">
+              <div class="spec-card-img">
+                <img src="https://images.unsplash.com/photo-1540648639573-8c848de23f0a?auto=format&fit=crop&w=600&h=700&q=80" alt="Omakase">
+              </div>
+              <div class="spec-card-info">
+                <span class="spec-card-kanji">お任せ</span>
+                <h3>Omakase</h3>
+                <p>15 tempos, confianca total no chef</p>
+              </div>
+            </div>
+            <div class="spec-card-face spec-card-back">
+              <span class="spec-card-kanji-lg">お任せ</span>
+              <h3>Omakase</h3>
+              <p>15 tempos de pura arte culinaria. Ingredientes sazonais, harmonizacao com sake premium. Apenas 8 lugares no balcao exclusivo. Reserva obrigatoria.</p>
+              <span class="spec-card-cta">Reservar</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU DESTAQUE -->
+  <section class="section menu-section" id="menu">
+    <div class="container">
+      <div class="menu-layout">
+        <div class="menu-left">
+          <span class="section-label reveal-up">Menu</span>
+          <h2 class="section-title reveal-up" style="--d:0.1s">Pratos de assinatura</h2>
+          <p class="section-desc reveal-up" style="--d:0.2s">Cada prato conta uma historia entre o Japao ancestral e a inovacao contemporanea.</p>
+          <div class="menu-img-feature clip-reveal-horizontal" style="--d:0.3s">
+            <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=600&h=400&q=80" alt="Prato assinatura">
+          </div>
+        </div>
+        <div class="menu-right">
+          <div class="menu-category">
+            <h3 class="menu-cat-title stagger" style="--i:0">Entradas</h3>
+            <div class="menu-item stagger" style="--i:1">
+              <div class="menu-item-info">
+                <h4>Edamame Trufado</h4>
+                <p>Edamame fresco, oleo de trufa negra, flor de sal</p>
+              </div>
+              <span class="menu-item-price">R$ 38</span>
+            </div>
+            <div class="menu-item stagger" style="--i:2">
+              <div class="menu-item-info">
+                <h4>Gyoza de Wagyu</h4>
+                <p>8 pecas. Wagyu, cebolinha, molho ponzu caseiro</p>
+              </div>
+              <span class="menu-item-price">R$ 62</span>
+            </div>
+            <div class="menu-item stagger" style="--i:3">
+              <div class="menu-item-info">
+                <h4>Tataki de Atum</h4>
+                <p>Atum bluefin selado, gergelim negro, molho yuzu kosho</p>
+              </div>
+              <span class="menu-item-price">R$ 78</span>
+            </div>
+          </div>
+          <div class="menu-category">
+            <h3 class="menu-cat-title stagger" style="--i:0">Pratos Principais</h3>
+            <div class="menu-item stagger" style="--i:1">
+              <div class="menu-item-info">
+                <h4>Tonkotsu Ramen 48h</h4>
+                <p>Caldo de porco 48h, chashu, ovo marinado, nori, negi</p>
+              </div>
+              <span class="menu-item-price">R$ 68</span>
+            </div>
+            <div class="menu-item stagger" style="--i:2">
+              <div class="menu-item-info">
+                <h4>Chirashi Premium</h4>
+                <p>12 variedades de peixes sobre arroz de sushi, ovas de ikura</p>
+              </div>
+              <span class="menu-item-price">R$ 128</span>
+            </div>
+            <div class="menu-item stagger" style="--i:3">
+              <div class="menu-item-info">
+                <h4>Robata de Miso</h4>
+                <p>Black cod marinado 72h em miso branco, grelhado na robata</p>
+              </div>
+              <span class="menu-item-price">R$ 148</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAKE -->
+  <section class="section sake-section" id="sake">
+    <div class="sake-bg">
+      <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1920&h=1080&q=80" alt="Sake collection">
+    </div>
+    <div class="sake-overlay"></div>
+    <div class="container sake-content">
+      <span class="section-label reveal-up">Sake</span>
+      <h2 class="section-title sake-title reveal-up" style="--d:0.1s">A alma liquida do Japao</h2>
+      <p class="section-desc reveal-up" style="--d:0.2s">Nossa sake bar reune mais de 80 rotulos importados diretamente das melhores kura do Japao. De Niigata a Hiroshima, cada garrafa conta a historia de sua regiao.</p>
+      <div class="sake-stats reveal-up" style="--d:0.3s">
+        <div class="sake-stat">
+          <span class="sake-stat-num">80+</span>
+          <span class="sake-stat-label">Rotulos</span>
+        </div>
+        <div class="sake-stat">
+          <span class="sake-stat-num">15</span>
+          <span class="sake-stat-label">Prefeituras</span>
+        </div>
+        <div class="sake-stat">
+          <span class="sake-stat-num">6</span>
+          <span class="sake-stat-label">Categorias</span>
+        </div>
+      </div>
+      <a href="sake-menu/index.html" class="btn btn-red reveal-up" style="--d:0.4s">Explorar Sake Menu</a>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section class="section galeria" id="galeria">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label reveal-up">Galeria</span>
+        <h2 class="section-title reveal-up" style="--d:0.1s">Momentos no Kaze</h2>
+      </div>
+      <div class="gallery-mosaic">
+        <div class="gallery-item gallery-tall clip-reveal-horizontal" style="--d:0s">
+          <img src="https://images.unsplash.com/photo-1583623025817-d180a2221d0a?auto=format&fit=crop&w=500&h=800&q=80" alt="Sushi detalhe">
+        </div>
+        <div class="gallery-item clip-reveal-horizontal" style="--d:0.1s">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&h=400&q=80" alt="Ambiente">
+        </div>
+        <div class="gallery-item clip-reveal-horizontal" style="--d:0.2s">
+          <img src="https://images.unsplash.com/photo-1516684669134-de6f7c473a2a?auto=format&fit=crop&w=600&h=400&q=80" alt="Sake servico">
+        </div>
+        <div class="gallery-item gallery-wide clip-reveal-horizontal" style="--d:0.15s">
+          <img src="https://images.unsplash.com/photo-1590846406792-0adc7f938f1d?auto=format&fit=crop&w=800&h=400&q=80" alt="Balcao omakase">
+        </div>
+        <div class="gallery-item clip-reveal-horizontal" style="--d:0.25s">
+          <img src="https://images.unsplash.com/photo-1557872943-16a5ac26437e?auto=format&fit=crop&w=600&h=600&q=80" alt="Ramen">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OMAKASE EXPERIENCE -->
+  <section class="section omakase-section">
+    <div class="container">
+      <div class="omakase-grid">
+        <div class="omakase-img clip-reveal-horizontal">
+          <img src="https://images.unsplash.com/photo-1580822184713-fc5400e7fe10?auto=format&fit=crop&w=800&h=600&q=80" alt="Experiencia omakase">
+        </div>
+        <div class="omakase-text">
+          <span class="section-label reveal-up">Experiencia</span>
+          <h2 class="section-title reveal-up" style="--d:0.1s">Omakase — Confianca total</h2>
+          <p class="section-desc reveal-up" style="--d:0.2s">"Omakase" significa "deixo nas suas maos". Sente-se no balcao exclusivo para 8 pessoas e entregue-se a uma jornada de 15 tempos criada no momento pelo nosso itamae.</p>
+          <div class="omakase-details reveal-up" style="--d:0.3s">
+            <div class="omakase-detail">
+              <strong>15 tempos</strong>
+              <p>Pecas criadas no momento</p>
+            </div>
+            <div class="omakase-detail">
+              <strong>8 lugares</strong>
+              <p>Balcao exclusivo</p>
+            </div>
+            <div class="omakase-detail">
+              <strong>R$ 480</strong>
+              <p>Por pessoa com sake</p>
+            </div>
+          </div>
+          <a href="omakase/index.html" class="btn btn-red reveal-up" style="--d:0.4s">Reservar Omakase</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="section depoimentos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label reveal-up">Avaliacoes</span>
+        <h2 class="section-title reveal-up" style="--d:0.1s">Experiencias compartilhadas</h2>
+      </div>
+      <div class="testimonials-track">
+        <div class="testimonial reveal-up" style="--d:0.1s">
+          <div class="testimonial-rating">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="testimonial-text">"O omakase do Kaze e a experiencia gastronomica mais marcante que ja tive em Sao Paulo. Cada peca conta uma historia."</p>
+          <div class="testimonial-author">
+            <strong>Fernanda Yamamoto</strong>
+            <span>Food Critic</span>
+          </div>
+        </div>
+        <div class="testimonial reveal-up" style="--d:0.2s">
+          <div class="testimonial-rating">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="testimonial-text">"O tonkotsu ramen de 48 horas e viciante. A profundidade do caldo e impressionante. Voltei 4 vezes so neste mes."</p>
+          <div class="testimonial-author">
+            <strong>Lucas Tanaka</strong>
+            <span>Chef, restaurante Aiko</span>
+          </div>
+        </div>
+        <div class="testimonial reveal-up" style="--d:0.3s">
+          <div class="testimonial-rating">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="testimonial-text">"A selecao de sakes e absurda. O sake sommelier nos guiou por uma degustacao inesquecivel. O melhor programa de sexta-feira."</p>
+          <div class="testimonial-author">
+            <strong>Rafael & Marina</strong>
+            <span>Clientes regulares</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCALIZACAO -->
+  <section class="section localizacao" id="contato">
+    <div class="container">
+      <div class="loc-grid">
+        <div class="loc-info">
+          <span class="section-label reveal-up">Localizacao</span>
+          <h2 class="section-title reveal-up" style="--d:0.1s">Nos encontre</h2>
+          <div class="loc-items reveal-up" style="--d:0.2s">
+            <div class="loc-item">
+              <h4>Endereco</h4>
+              <p>Rua Liberdade, 1200 — Liberdade<br>Sao Paulo, SP — 01503-010</p>
+            </div>
+            <div class="loc-item">
+              <h4>Horarios</h4>
+              <p>Terca a Quinta: 18h30 - 23h<br>Sexta e Sabado: 18h30 - 00h<br>Domingo: 12h - 16h (Almoco)</p>
+            </div>
+            <div class="loc-item">
+              <h4>Contato</h4>
+              <p>+55 (11) 3456-7890<br>reservas@kazesaopaulo.com.br</p>
+            </div>
+          </div>
+        </div>
+        <div class="loc-map reveal-up" style="--d:0.3s">
+          <div class="map-frame">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&h=500&q=80" alt="Localizacao Kaze">
+            <div class="map-hover">
+              <span>Ver no Google Maps</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section cta-section">
+    <div class="container">
+      <div class="cta-box">
+        <div class="cta-pattern"></div>
+        <div class="cta-kanji">風</div>
+        <span class="section-label reveal-up">Reservas</span>
+        <h2 class="cta-title reveal-up" style="--d:0.1s">Sua mesa espera</h2>
+        <p class="section-desc reveal-up" style="--d:0.2s;margin:0 auto 32px;">Reserve para o jantar ou garanta seu lugar no omakase exclusivo. Grupos e eventos sob consulta.</p>
+        <div class="cta-actions reveal-up" style="--d:0.3s">
+          <a href="omakase/index.html" class="btn btn-red">Reservar Omakase</a>
+          <a href="#contato" class="btn btn-outline">Fale Conosco</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-kanji">風</span>
+            <span class="logo-text">Kaze</span>
+          </a>
+          <p>Izakaya japonesa contemporanea. A essencia do vento japones na gastronomia paulistana.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navegacao</h4>
+          <a href="#inicio">Inicio</a>
+          <a href="#filosofia">Filosofia</a>
+          <a href="#especialidades">Especialidades</a>
+          <a href="#menu">Menu</a>
+          <a href="#galeria">Galeria</a>
+        </div>
+        <div class="footer-links">
+          <h4>Experiencias</h4>
+          <a href="sushi-bar/index.html">Sushi Bar</a>
+          <a href="ramen/index.html">Ramen</a>
+          <a href="sake-menu/index.html">Sake Menu</a>
+          <a href="omakase/index.html">Omakase</a>
+        </div>
+        <div class="footer-social">
+          <h4>Redes Sociais</h4>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.13C5.12 19.56 12 19.56 12 19.56s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>2024 Kaze. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP -->
+  <a href="https://wa.me/5511345678901" class="whatsapp-float" aria-label="WhatsApp" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- THEME PANEL -->
+  <div class="theme-panel" id="themePanel">
+    <button class="theme-toggle" id="themeToggle" aria-label="Trocar tema">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+    </button>
+    <div class="theme-dropdown" id="themeDropdown">
+      <h4>Temas</h4>
+      <div class="theme-presets">
+        <button class="theme-preset active" data-theme="default" title="Torii">
+          <span style="background:#0a0a0a"></span>
+          <span style="background:#c41e2a"></span>
+          <span style="background:#d4a843"></span>
+        </button>
+        <button class="theme-preset" data-theme="zen" title="Zen">
+          <span style="background:#0f110f"></span>
+          <span style="background:#6b8f71"></span>
+          <span style="background:#c4b89a"></span>
+        </button>
+        <button class="theme-preset" data-theme="sakura" title="Sakura">
+          <span style="background:#1a0f14"></span>
+          <span style="background:#d4829c"></span>
+          <span style="background:#f0c8d8"></span>
+        </button>
+        <button class="theme-preset" data-theme="indigo" title="Indigo">
+          <span style="background:#0a0a14"></span>
+          <span style="background:#4a5fa8"></span>
+          <span style="background:#8b9ad4"></span>
+        </button>
+        <button class="theme-preset" data-theme="washi" title="Washi">
+          <span style="background:#f0ebe0"></span>
+          <span style="background:#8b2020"></span>
+          <span style="background:#2a2a2a"></span>
+        </button>
+      </div>
+      <div class="theme-custom">
+        <h5>Personalizado</h5>
+        <div class="color-row">
+          <label>Fundo</label>
+          <input type="color" id="customBg" value="#0a0a0a">
+        </div>
+        <div class="color-row">
+          <label>Destaque</label>
+          <input type="color" id="customAccent" value="#c41e2a">
+        </div>
+        <div class="color-row">
+          <label>Dourado</label>
+          <input type="color" id="customGold" value="#d4a843">
+        </div>
+        <div class="color-row">
+          <label>Texto</label>
+          <input type="color" id="customText" value="#f5f0e8">
+        </div>
+        <button class="btn btn-red btn-sm" id="applyCustom">Aplicar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
